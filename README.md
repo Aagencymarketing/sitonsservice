@@ -20,3 +20,8 @@ Vanno inseriti solo così, altrimenti partono senza consenso:
     <script type="text/plain" data-consent="marketing">...</script>
 
 Il banner cookie compare da solo appena ne esiste almeno uno. Aggiornare anche la tabella in `cookie.html`.
+
+## Vercel
+
+`vercel.json` contiene `X-Robots-Tag: noindex` per tenere l'anteprima fuori da Google.
+**Va tolto prima di andare online con il dominio definitivo.**

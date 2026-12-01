@@ -81,6 +81,10 @@
   var day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(wd);
   if (day < 0) return;
 
+  var rows = document.querySelectorAll(".hours tbody tr");
+  var rowIndex = day === 0 ? 2 : (day === 6 ? 1 : 0);
+  if (rows[rowIndex]) rows[rowIndex].classList.add("is-today");
+
   label.textContent = "Oggi";
   if (HOURS[day]) {
     el.textContent = "Aperti " + HOURS[day];

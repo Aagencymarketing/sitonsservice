@@ -9,8 +9,9 @@ Anteprima locale:
 
 ## Da completare prima della pubblicazione
 
-Tutti i campi evidenziati in giallo `[DA COMPLETARE]` in `index.html`, `privacy.html`, `cookie.html`:
-ragione sociale, P.IVA, indirizzo, email, hosting, data di pubblicazione.
+Restano i campi in giallo `[DA COMPLETARE]` nel footer di tutte le pagine, obbligatori per le
+società di capitali (art. 2250 c.c.): sede legale, numero REA, capitale sociale.
+Se l'hosting definitivo non sarà Vercel, aggiornare il punto 5 di `privacy.html`.
 
 ## Script di terze parti (GA4, Meta Pixel, ecc.)
 

@@ -1215,3 +1215,5 @@ a[href^="tel:"] { white-space: nowrap; }
 }
 .story-fix .story-label { color: var(--red-text); }
 .story-fix p:last-child { margin: 0; color: #e2e1dd; }
+
+.footer-company { font-size: .85rem; }

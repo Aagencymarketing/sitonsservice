@@ -1,0 +1,22 @@
+# NS Service – landing page
+
+Sito statico (HTML + CSS + JS vanilla), nessuna build, nessuna dipendenza esterna.
+Font Archivo self-hosted (licenza OFL in `assets/fonts/`), quindi nessuna chiamata a Google Fonts.
+
+Anteprima locale:
+
+    python3 -m http.server 8000
+
+## Da completare prima della pubblicazione
+
+Tutti i campi evidenziati in giallo `[DA COMPLETARE]` in `index.html`, `privacy.html`, `cookie.html`:
+ragione sociale, P.IVA, indirizzo, email, hosting, data di pubblicazione.
+
+## Script di terze parti (GA4, Meta Pixel, ecc.)
+
+Vanno inseriti solo così, altrimenti partono senza consenso:
+
+    <script type="text/plain" data-consent="statistiche">...</script>
+    <script type="text/plain" data-consent="marketing">...</script>
+
+Il banner cookie compare da solo appena ne esiste almeno uno. Aggiornare anche la tabella in `cookie.html`.

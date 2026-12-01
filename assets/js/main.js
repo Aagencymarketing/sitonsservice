@@ -61,3 +61,32 @@
     }).observe(heroCta);
   }
 })();
+
+// Orari di oggi, calcolati sull'ora italiana. Non conosce le festività: per questo
+// mostriamo solo l'orario del giorno e non "aperto adesso".
+(function () {
+  "use strict";
+  var el = document.querySelector(".js-hours");
+  var label = document.querySelector(".js-hours-label");
+  if (!el || !window.Intl) return;
+
+  var FULL = "8:30–12:30 e 14:30–18:30";
+  var HOURS = [null, FULL, FULL, FULL, FULL, FULL, "8:30–12:30"]; // 0 = domenica
+
+
+  var wd;
+  try {
+    wd = new Intl.DateTimeFormat("en-US", { timeZone: "Europe/Rome", weekday: "short" }).format(new Date());
+  } catch (e) { return; }
+  var day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(wd);
+  if (day < 0) return;
+
+  label.textContent = "Oggi";
+  if (HOURS[day]) {
+    el.textContent = "Aperti " + HOURS[day];
+  } else {
+    el.textContent = "Chiusi. Riapriamo lunedì alle 8:30";
+  }
+  el.title = "Lun–ven " + FULL + ", sabato 8:30–12:30, domenica chiuso";
+
+})();
